@@ -4,7 +4,7 @@
 
 **Para onde vai o dinheiro público da Paraíba? Painel interativo com os gastos do Governo do Estado e dos 223 municípios, com dados ao vivo do Tesouro Nacional.**
 
-### [🔗 Abrir o painel](https://transparencia-pb.vercel.app)
+### [🔗 Abrir o painel](https://portif-lio-oficial.vercel.app/transparencia/)
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-1E4D7B?style=flat-square&logo=javascript&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-4-1E4D7B?style=flat-square&logo=chartdotjs&logoColor=white)
