@@ -1,0 +1,11 @@
+{
+  "name": "transparencia-pb",
+  "version": "1.0.0",
+  "description": "Painel de gastos públicos da Paraíba e dos 223 municípios com dados ao vivo do Tesouro Nacional (SICONFI)",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "dev": "npx serve ."
+  },
+  "license": "MIT"
+}
